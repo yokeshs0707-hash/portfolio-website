@@ -1,0 +1,181 @@
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---------- Layout helpers ---------- */
+.container-x {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+.section-title {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #0f172a;
+}
+.section-sub {
+  margin-top: 0.75rem;
+  max-width: 42rem;
+  font-size: 1rem;
+  color: #475569;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.btn:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+.btn-primary {
+  background-color: #4f46e5;
+  color: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.btn-primary:hover { background-color: #6366f1; }
+
+.btn-outline {
+  border-color: #cbd5e1;
+  color: #1e293b;
+}
+.btn-outline:hover { background-color: #f1f5f9; }
+
+/* ---------- Navigation item ---------- */
+.nav-link {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  color: #475569;
+  transition: background-color 0.2s, color 0.2s;
+}
+.nav-link:hover {
+  background-color: #f1f5f9;
+  color: #4f46e5;
+}
+
+/* ---------- Card ---------- */
+.card {
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+}
+
+/* ---------- Badge ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  background-color: #eef2ff;
+  color: #4338ca;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px #c7d2fe;
+}
+
+/* ---------- Form ---------- */
+.field-label {
+  display: block;
+  margin-bottom: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+}
+.field {
+  width: 100%;
+  padding: 0.625rem 1rem;
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+.field::placeholder { color: #94a3b8; }
+.field:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* ---------- Footer link ---------- */
+.social-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #64748b;
+  transition: color 0.2s;
+}
+.social-link:hover { color: #4f46e5; }
+
+/* ---------- Responsive (tablet and desktop) ---------- */
+@media (min-width: 640px) {
+  .container-x { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .section { padding-top: 5rem; padding-bottom: 5rem; }
+  .section-title { font-size: 2.25rem; line-height: 2.5rem; }
+  .section-sub { font-size: 1.125rem; }
+}
+@media (min-width: 1024px) {
+  .container-x { padding-left: 2rem; padding-right: 2rem; }
+  .section { padding-top: 6rem; padding-bottom: 6rem; }
+}
+
+/* ---------- Dark mode (follows device setting) ---------- */
+@media (prefers-color-scheme: dark) {
+  .section-title { color: #ffffff; }
+  .section-sub { color: #94a3b8; }
+
+  .btn-outline { border-color: #475569; color: #f1f5f9; }
+  .btn-outline:hover { background-color: #1e293b; }
+
+  .nav-link { color: #cbd5e1; }
+  .nav-link:hover { background-color: #1e293b; color: #818cf8; }
+
+  .card { background-color: #0f172a; border-color: #1e293b; }
+
+  .badge {
+    background-color: rgba(99, 102, 241, 0.1);
+    color: #a5b4fc;
+    box-shadow: inset 0 0 0 1px rgba(99, 102, 241, 0.3);
+  }
+
+  .field-label { color: #cbd5e1; }
+  .field { background-color: #0f172a; color: #ffffff; border-color: #334155; }
+
+  .social-link { color: #94a3b8; }
+  .social-link:hover { color: #818cf8; }
+}
